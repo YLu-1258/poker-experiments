@@ -1,0 +1,51 @@
+[
+  {
+    "sequence": [
+      "Check",
+      "Bet(5)",
+      "Raise(18)",
+      "Call",
+      "6h",
+      "Check",
+      "Bet(23)",
+      "Raise(83)",
+      "Call",
+      "Kd",
+      "Check"
+    ],
+    "strategy_file": "strategy_90.json"
+  },
+  {
+    "sequence": [
+      "Check",
+      "Bet(5)",
+      "Raise(18)",
+      "Call",
+      "6h",
+      "Check",
+      "Bet(23)",
+      "Raise(83)",
+      "Call",
+      "Kd",
+      "Check",
+      "AllIn(99)"
+    ],
+    "strategy_file": "strategy_91.json"
+  },
+  {
+    "sequence": [
+      "Check",
+      "Bet(5)",
+      "Raise(18)",
+      "Call",
+      "6h",
+      "Check",
+      "Bet(23)",
+      "Raise(83)",
+      "Call",
+      "Kd",
+      "AllIn(99)"
+    ],
+    "strategy_file": "strategy_93.json"
+  }
+]

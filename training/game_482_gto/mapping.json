@@ -1,0 +1,76 @@
+[
+  {
+    "sequence": [
+      "Check",
+      "Bet(7)",
+      "Raise(25)",
+      "Call",
+      "Ts",
+      "Check",
+      "Check",
+      "9c",
+      "Check"
+    ],
+    "strategy_file": "strategy_80.json"
+  },
+  {
+    "sequence": [
+      "Check",
+      "Bet(7)",
+      "Raise(25)",
+      "Call",
+      "Ts",
+      "Check",
+      "Check",
+      "9c",
+      "Check",
+      "Bet(32)"
+    ],
+    "strategy_file": "strategy_81.json"
+  },
+  {
+    "sequence": [
+      "Check",
+      "Bet(7)",
+      "Raise(25)",
+      "Call",
+      "Ts",
+      "Check",
+      "Check",
+      "9c",
+      "Check",
+      "Bet(32)",
+      "Raise(116)"
+    ],
+    "strategy_file": "strategy_82.json"
+  },
+  {
+    "sequence": [
+      "Check",
+      "Bet(7)",
+      "Raise(25)",
+      "Call",
+      "Ts",
+      "Check",
+      "Check",
+      "9c",
+      "Bet(32)"
+    ],
+    "strategy_file": "strategy_83.json"
+  },
+  {
+    "sequence": [
+      "Check",
+      "Bet(7)",
+      "Raise(25)",
+      "Call",
+      "Ts",
+      "Check",
+      "Check",
+      "9c",
+      "Bet(32)",
+      "Raise(116)"
+    ],
+    "strategy_file": "strategy_84.json"
+  }
+]

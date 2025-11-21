@@ -1,0 +1,749 @@
+[
+  {
+    "hand": "2d2c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "2h2c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "2s2c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ac2c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 2.9802322e-8,
+    "ev": 0.0
+  },
+  {
+    "hand": "2h2d",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "2s2d",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "2s2h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ah2h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "As2s",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "3s3h",
+    "frequencies": [
+      "0.0000",
+      "1.0000"
+    ],
+    "equity": 1.0,
+    "ev": 299.0
+  },
+  {
+    "hand": "Ah3h",
+    "frequencies": [
+      "0.3977",
+      "0.6023"
+    ],
+    "equity": 0.28638116,
+    "ev": -1.2923084
+  },
+  {
+    "hand": "As3s",
+    "frequencies": [
+      "0.2840",
+      "0.7160"
+    ],
+    "equity": 0.29549128,
+    "ev": 1.2146456
+  },
+  {
+    "hand": "4h4c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "4s4c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ac4c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "4s4h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ah4h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "As4s",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "5h5c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "5s5c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ac5c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "5s5h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ah5h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "As5s",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "6d6c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "6h6c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "6s6c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "6h6d",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "6s6d",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "6s6h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "7h7c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "7s7c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ac7c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "7s7h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ah7h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 2.9802322e-8,
+    "ev": 0.0
+  },
+  {
+    "hand": "As7s",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "8h8c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "8s8c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ac8c",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "8s8h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Ah8h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 2.9802322e-8,
+    "ev": 0.0
+  },
+  {
+    "hand": "As8s",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "Kh9h",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.13646784,
+    "ev": 0.0
+  },
+  {
+    "hand": "JcTc",
+    "frequencies": [
+      "0.6530",
+      "0.3470"
+    ],
+    "equity": 0.2853082,
+    "ev": -0.90119946
+  },
+  {
+    "hand": "AcTc",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "JhTh",
+    "frequencies": [
+      "0.3313",
+      "0.6687"
+    ],
+    "equity": 0.29601553,
+    "ev": 1.284102
+  },
+  {
+    "hand": "AhTh",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 2.9802322e-8,
+    "ev": 0.0
+  },
+  {
+    "hand": "JsTs",
+    "frequencies": [
+      "0.8812",
+      "0.1188"
+    ],
+    "equity": 0.2888592,
+    "ev": -0.13116059
+  },
+  {
+    "hand": "AsTs",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "AhJh",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "AsJh",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "AcJs",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 2.9802322e-8,
+    "ev": 0.0
+  },
+  {
+    "hand": "AhJs",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "AsJs",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.0,
+    "ev": 0.0
+  },
+  {
+    "hand": "QdQc",
+    "frequencies": [
+      "0.0000",
+      "1.0000"
+    ],
+    "equity": 0.5431355,
+    "ev": 106.20264
+  },
+  {
+    "hand": "QhQc",
+    "frequencies": [
+      "0.0003",
+      "0.9997"
+    ],
+    "equity": 0.38409162,
+    "ev": 39.07138
+  },
+  {
+    "hand": "KcQc",
+    "frequencies": [
+      "0.0167",
+      "0.9833"
+    ],
+    "equity": 0.31621468,
+    "ev": 10.263933
+  },
+  {
+    "hand": "KhQc",
+    "frequencies": [
+      "0.9468",
+      "0.0532"
+    ],
+    "equity": 0.29055935,
+    "ev": -0.020736966
+  },
+  {
+    "hand": "KsQc",
+    "frequencies": [
+      "0.6673",
+      "0.3327"
+    ],
+    "equity": 0.2821887,
+    "ev": -1.3004276
+  },
+  {
+    "hand": "QhQd",
+    "frequencies": [
+      "0.0000",
+      "1.0000"
+    ],
+    "equity": 0.5010596,
+    "ev": 88.454254
+  },
+  {
+    "hand": "KcQd",
+    "frequencies": [
+      "0.8674",
+      "0.1326"
+    ],
+    "equity": 0.28122002,
+    "ev": -0.5743756
+  },
+  {
+    "hand": "KhQd",
+    "frequencies": [
+      "0.7565",
+      "0.2435"
+    ],
+    "equity": 0.2929357,
+    "ev": 0.1488364
+  },
+  {
+    "hand": "KsQd",
+    "frequencies": [
+      "0.1582",
+      "0.8418"
+    ],
+    "equity": 0.28536132,
+    "ev": -2.1658785
+  },
+  {
+    "hand": "KcQh",
+    "frequencies": [
+      "0.9912",
+      "0.0088"
+    ],
+    "equity": 0.2664089,
+    "ev": -0.09288216
+  },
+  {
+    "hand": "KhQh",
+    "frequencies": [
+      "0.0005",
+      "0.9995"
+    ],
+    "equity": 0.33941758,
+    "ev": 20.228514
+  },
+  {
+    "hand": "KsQh",
+    "frequencies": [
+      "0.7257",
+      "0.2743"
+    ],
+    "equity": 0.27302536,
+    "ev": -2.1340353
+  },
+  {
+    "hand": "KhKc",
+    "frequencies": [
+      "0.0000",
+      "1.0000"
+    ],
+    "equity": 1.0,
+    "ev": 298.9968
+  },
+  {
+    "hand": "KsKc",
+    "frequencies": [
+      "0.0000",
+      "1.0000"
+    ],
+    "equity": 0.99999994,
+    "ev": 299.0009
+  },
+  {
+    "hand": "AcKc",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.076219946,
+    "ev": 0.0
+  },
+  {
+    "hand": "AhKc",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.08454543,
+    "ev": 0.0
+  },
+  {
+    "hand": "AsKc",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.09313333,
+    "ev": 0.0
+  },
+  {
+    "hand": "KsKh",
+    "frequencies": [
+      "0.0000",
+      "1.0000"
+    ],
+    "equity": 1.0,
+    "ev": 298.99683
+  },
+  {
+    "hand": "AcKh",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.09902573,
+    "ev": 0.0
+  },
+  {
+    "hand": "AsKh",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.115700096,
+    "ev": 0.0
+  },
+  {
+    "hand": "AcKs",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.063094616,
+    "ev": 0.0
+  },
+  {
+    "hand": "AhKs",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.075204074,
+    "ev": 0.0
+  },
+  {
+    "hand": "AsKs",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.07751775,
+    "ev": 0.0
+  },
+  {
+    "hand": "AdAc",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.25032824,
+    "ev": 0.0
+  },
+  {
+    "hand": "AhAc",
+    "frequencies": [
+      "0.6678",
+      "0.3322"
+    ],
+    "equity": 0.27336538,
+    "ev": -2.5372868
+  },
+  {
+    "hand": "AsAc",
+    "frequencies": [
+      "0.5676",
+      "0.4324"
+    ],
+    "equity": 0.28280866,
+    "ev": -1.5803788
+  },
+  {
+    "hand": "AhAd",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.25249016,
+    "ev": 0.0
+  },
+  {
+    "hand": "AsAd",
+    "frequencies": [
+      "1.0000",
+      "0.0000"
+    ],
+    "equity": 0.26248008,
+    "ev": 0.0
+  },
+  {
+    "hand": "AsAh",
+    "frequencies": [
+      "0.4369",
+      "0.5631"
+    ],
+    "equity": 0.28478757,
+    "ev": -1.5870972
+  }
+]
